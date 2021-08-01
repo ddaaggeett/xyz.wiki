@@ -4,7 +4,7 @@
   - google `webClientId`
   - google `webClientSecret`
   - google `androidClientId`
-  - `serverIP` ie: 3000
+  - `serverIP` ie: 192.168.0.1
   - `socketPort` ie: 4000
   - `expressPort` ie: 4005
 

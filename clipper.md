@@ -17,7 +17,7 @@ mobile [youtube, etc.] video clipper while watching
   - `thumbnails.png`
   - `info.txt`
 
-<img src="https://github.com/ddaaggeett/xyz/blob/xyz/assets/demo.jpg?raw=true" width="300" height="" alt="demo image">
+<img src="./assets/demo.jpg" width="300" height="" alt="demo image">
 
 Please reach out to help with a fun project. [This youtube channel](https://www.youtube.com/c/ddaaggeett/videos) is an example of this software's output. If you listen to long conversations, this project could be for you. Let's fix the limited cultural narrative capacity.
 

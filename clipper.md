@@ -1,5 +1,5 @@
 **||--------CLIPPER--------||**
-
+<br/>
 mobile [youtube, etc.] video clipper while watching
 
 **CURRENT FUNCTIONALITY**
@@ -21,6 +21,4 @@ mobile [youtube, etc.] video clipper while watching
 
 Please reach out to help with a fun project. [This youtube channel](https://www.youtube.com/c/ddaaggeett/videos) is an example of this software's output. If you listen to long conversations, this project could be for you. Let's fix the limited cultural narrative capacity.
 
-license MIT<br />
-copyright Dave Daggett @ ddaaggeett.xyz<br />
-date 2022<br />
+license: MIT

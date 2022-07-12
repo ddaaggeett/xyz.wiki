@@ -19,7 +19,8 @@ prerequisite installs:
 install dependencies:
 - `$ yarn`
 - `$ pip install opencv-contrib-python`
-start server: `$ npm run server`<br />
+
+server: `$ npm run server`<br />
 mobile app: `$ npm start` view with the [expo Go app](https://play.google.com/store/apps/details?id=host.exp.exponent&hl=en_US&gl=US)<br />
 web app: `$ npm run web`
 

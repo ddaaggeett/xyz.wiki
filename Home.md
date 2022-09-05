@@ -24,6 +24,5 @@ server: `$ npm run server`<br />
 mobile app: `$ npm start` view with the [expo Go app](https://play.google.com/store/apps/details?id=host.exp.exponent&hl=en_US&gl=US)<br />
 web app: `$ npm run web`
 
-license - see individual projects above<br />
-copyright Dave Daggett @ ddaaggeett.xyz<br />
-date 2022<br />
+LICENSE: [GPLv3](https://github.com/ddaaggeett/xyz/blob/main/LICENSE)  
+copyright 2015-2022, Dave Daggett, ddaaggeett.com  
